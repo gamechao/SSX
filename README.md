@@ -14,6 +14,7 @@ A free community MOD authoring and management toolkit for *StarSavior*, includin
 ## 📦 下载 / Downloads
 
 - **[📦 下载 StarSaviorX v1.0.0 (Windows x64)](releases/StarSaviorX-1.0.0-win-x64.zip)**
+- **[🎬 B 站视频教程 / Video Tutorial (Bilibili)](https://www.bilibili.com/video/BV1NEScz9ESx/)**
 - **[🔐 SHA-256 校验和 / Checksums](releases/SHA256SUMS.txt)**
 - **[📄 二进制使用许可 / Binary License](LICENSE.txt)** · **[⚠️ 免责声明 / Disclaimer](DISCLAIMER.md)** · **[📜 第三方组件声明 / Third-Party Notices](THIRD_PARTY_NOTICES.md)**
 
