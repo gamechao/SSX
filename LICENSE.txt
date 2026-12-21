@@ -1,0 +1,18 @@
+二进制软件使用许可 / Binary Software License
+
+适用对象：StarSaviorX (SSX) 发布包中发布者自行开发且有权授权的程序与配套脚本部分。第三方组件受各自许可证约束。
+
+1. 发布者对自行开发部分保留著作权。允许免费下载、安装、运行并在合法合规前提下使用发布者通过官方仓库提供的未经修改的二进制版本。
+2. 本许可不提供桌面端与插件应用的实现源码授权，本项目不是整体开源项目。
+3. 未经另行书面授权，不授予出售、商业分发、再许可、篡改后再分发项目自有二进制程序或冒用项目名义的权利。
+4. 本许可不限制第三方开源组件原许可证已授予的权利，也不限制适用法律不能排除的权利。
+5. 本许可不授予任何游戏素材、游戏代码、游戏 DLL、第三方 MOD、第三方 3D 模型或外部平台内容的权利。
+6. 软件按“现状（AS-IS）”提供；在法律允许的最大范围内，发布者不保证适用性、兼容性、不侵权、账号安全或持续维护。
+
+---
+
+Binary Use License (English Summary)
+
+Applies to the publisher-authored binaries and companion scripts distributed in official StarSaviorX (SSX) releases. Third-party components remain governed by their respective licenses.
+
+Free download, installation, and lawful personal use of unmodified official binaries are permitted. No source code license is granted; this is not an open-source project. Commercial sale, sublicensing, or unauthorized redistribution of proprietary binaries is not permitted without separate authorization. No rights are granted in any game assets, game code, third-party MODs, models, or trademarks. Provided "AS-IS" without warranty to the maximum extent permitted by law; mandatory statutory rights remain unaffected.

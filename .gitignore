@@ -1,0 +1,20 @@
+# Never commit personal data, local mods, exports, caches, or game binaries
+mods/
+units/
+exports/
+cache/
+backups/
+install-backups/
+reference/
+analysis/
+logs/
+*.pdb
+*.log
+*.bak
+*.user
+*.suo
+.vs/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
